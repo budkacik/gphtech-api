@@ -57,10 +57,10 @@ export default async function handler(req, res) {
     return res.status(200).json({
       success: false,
       source: 'fallback',
-      raised: 279,
+      raised: 1364,
       goal: 15000,
-      donors: 16,
-      percent: 1.86,
+      donors: 56,
+      percent: 9.1,
       error: error.message,
     });
   }
